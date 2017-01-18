@@ -71,7 +71,11 @@ http://www.sudouest.fr/2015/10/09/landes-decouvrez-la-musique-des-plantes-au-pla
 Acceleromètres
 https://fr.wikipedia.org/wiki/Acc%C3%A9l%C3%A9rom%C3%A8tre
 L'accélération vibratoire[modifier
-Les accélérations vibratoires sont considérées comme des accélérations de niveau moyen (généralement une centaine de g). Elles nécessitent un capteur de bande passante allant jusqu'à 10 kHz et de précision de l'ordre de 1 % de l'échelle de mesure du capteur.
+
+Les accélérations vibratoires sont considérées comme des accélérations de niveau moyen (généralement une centaine de g). 
+
+Elles nécessitent un capteur de bande passante allant jusqu'à 10 kHz et de précision de l'ordre de 1 % de l'échelle de mesure du capteur.
+
 Les accéléromètres utilisés, de type non-asservis, sont :
 
 *     à détection piézoélectrique
@@ -102,30 +106,59 @@ http://passeurdesciences.blog.lemonde.fr/2012/06/13/les-plantes-entendent-elles/
 https://gargantua.polytechnique.fr/siatel-web/linkto/?objectId=DOCF0021000001CC000000000000110D00000000
 
 ### 09/11/2016
+
 Louis and I pursue our researches and put together our project proposal, although the project seems completely foolish. Several weeks have gone by and we need to get back into the project and find a concrete path to follow. We are still thinking about a piezo sensor. The question of whether or not it would acually be sensitive enough to capture something remains completely open, even more so that internal vibratory plant production seems elusive, limited to certain plants at specific moments such as drought stress.
+
 Our proposition is here : https://drive.google.com/open?id=1phfCsEOTJLYcFH4XENyVGwOY-YmRugIKG3VnI3-fpYc
 
 ### 12/11/2016-15/11/2016
+
 Saturday and Sunday devoted to research. We still have no idea how this can all come together, and we need to buy parts. The online research gives few clus as to how to actually make something, some kind of circuitry which would actually work. I finally run acroos a project, "Pulsum Plantae", that seems to be very close to what we are looking for, where the artist pursues her idea of plants as forms of bio-sensors, responding to touch, sound, and light. Even moss generates a signal. Their GitHub leaves open many questions. Bribes of ideas, but not enough. I conclude that using an ECG sensor is maybe the trick.
+
 Monday and Tuesday shopping, first to St. Quentin radio (basic parts) and then to HackSpark for the ECG Sensor.
+
 Time passed: 12 hours
 
 ### 16/11/2016
+
 Today is the day in class to test our ECG Biosensors. We downloaded the code used with the kit sensor (Arduino and Processing) and plugged everything together. Louis' body served as a baseline ECG measure. It works, but the signal is very noisy. Louis modifies the arduino code to both regulate sampling intervals in order to smooth the signal and at the same time map the signal to predefined tones. I wonder if some kind of low-pass filter (capacitor) could be designed, but this is for later.
+
 We want to have an audio output. I put together a simple amplifier circuit based on an LM386N IC (this circuit needs to be improved) and a small 8W loudspeaker.
+
 Everything works thus far.
+
 After lunch, we buy a plant to begin testing. Our criteria is to have a succulent type plant, ie with an important internal water content, under the belief that this will improve internal conductivity. We choose an Aloe Vera at a local florist.
+
 To our surprise, the plant responds! Or, rather, the ECG signal deviates when moving the branches to which the electrodes are attached. This is a first success, although we have no clear idea of why it works nor of what exactly we are measuring. Some limitations: the plant only responds to direct contact/movement, not changes in sound or light. The questions need to be pursued, as well as refining the circuits.
 (see photos and video)
+
 Time passed : 8 hours
 
 
 ### 19/11/2016
+
 It occurred to me today that there was something askew using the ECG Biosensors. The ECG uses three cables, but on the Pulsum Plantae board there are only two inputs. And, there is also the inscription on the board, "Galvanico".
+
 More research. In fact, the notion of "biosensor" covers a variety of different methods to capture small electrical signals from biological materials : ECG; EMG, EEG, GSR ...
+
 GSR, or Galvanic Skin Reaction, measures skin conductivity : how much the skin conducts (conductivity) or doesn't (resistance). The two-probe approach and the card inscription "galvanico", suggests this as a method for listening to plants.
+
 The other point is to find acupuncture tools: the Pulsum Plantae project suggests needles for plants such as cactii, and electrode pads which differ from the ECG pads. The only supplier seems to be Phu-Xuan, in the 5th. Needles, magnetic points that could become electrodes (maybe...), plus miscellaneous things like alligator Clips at St Quentin Radio. Time passed : 5 hours, plus arranging Zotero and this journal.
 
+### 13/12/2016
 
+We reassembled the circuit for a new test. The first results are similar to what we’ve already seen. The big question is why it works. Louis finds other docs about “The Bio-Electric Potentials of Plants and Their Functional Significance” and even a Youtube video (links in the bibliography).
+
+We use a multimeter and acupuncture needles to measure the DC voltage between the soil and the plant which gives a positive reading (see photos). Do the plant and the soil act together as a kind of accumulator? What role does the soil humidity play?
+
+Next step. Instead of putting the 3 ECG probes on the plant, we stuff one of them in the soil. We observe a regular cycle, but we need to refine the processing code in order to assign frequency values to the cycle (see photos).
+
+In the afternoon, I work alone. Up until now, we’ve used Louis’ computer. Switching computers gives a surprising result. My computer has a metal back. When I touch the metal surface, the graph changes completely, gaining in amplitude.
+This suggests a ground fault, but also that the current is passing from the computer through the Arduino, the 8232 card, and then the plant (see photos).
+
+To do:
+* repeat the initial experience in a different environment with the least amount of electro-magnetic interference and check results;
+* add a common mass as a grounding element for all the components;
+* modify the Processing program by adding amplitude and frequency scales.
 
 
