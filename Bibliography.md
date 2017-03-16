@@ -1,10 +1,6 @@
 <html>
 <head>
 	<meta http-equiv="content-type" content="text/html; charset=windows-1252"/>
-	<title></title>
-	<style type="text/css">
-		a:link { so-language: zxx }
-	</style>
 </head>
 <body lang="en-US" dir="ltr">
 <p>&ldquo;Accelerometer
