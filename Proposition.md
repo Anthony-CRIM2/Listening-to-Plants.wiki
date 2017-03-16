@@ -1,18 +1,6 @@
 <html>
 <head>
 	<meta http-equiv="content-type" content="text/html; charset=windows-1252"/>
-	<title></title>
-	<style type="text/css">
-		p.sdendnote { margin-left: 0.6cm; text-indent: -0.6cm; margin-bottom: 0cm; font-size: 10pt; line-height: 100% }
-		h1 { margin-bottom: 0.21cm }
-		h1.cjk { font-family: "Microsoft YaHei"; font-size: 18pt }
-		h1.ctl { font-family: "Arial"; font-size: 18pt }
-		h2.western { font-family: "Liberation Sans", sans-serif; font-size: 16pt }
-		h2.cjk { font-family: "Microsoft YaHei"; font-size: 16pt }
-		h2.ctl { font-family: "Arial"; font-size: 16pt }
-		a:link { so-language: zxx }
-		a.sdendnoteanc { font-size: 57% }
-	</style>
 </head>
 <body lang="en-US" dir="ltr">
 <p>Names : Anthony Jahn ; Louis Aud&eacute;on</p>
